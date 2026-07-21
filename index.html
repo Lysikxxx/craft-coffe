@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoffeeCraft — Авторский кофе и десерты</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="icon">☕</span> Coffee<span>Craft</span>
+            </a>
+            <nav class="nav" id="nav-menu">
+                <a href="#hero" class="nav-link">Главная</a>
+                <a href="#menu" class="nav-link">Меню</a>
+                <a href="#about" class="nav-link">О нас</a>
+            </nav>
+            <div class="header-actions">
+                <button class="cart-btn" id="cart-btn">
+                    🛒 <span class="cart-count">0</span>
+                </button>
+                <button class="menu-toggle" id="menu-toggle">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Главный экран (Hero) -->
+    <section class="hero" id="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge">🔥 Лучшая кофейня города</div>
+                <h1 class="hero-title">Почувствуйте<br>вкус идеального<br><span>утра.</span></h1>
+                <p class="hero-text">Откройте для себя наш ассортимент авторского кофе свежей обжарки и свежайшей выпечки. Заказывайте прямо на сайте!</p>
+                <div class="hero-btns">
+                    <a href="#menu" class="btn btn-primary">Посмотреть меню</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция Расширенного Меню -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <h2 class="section-title">Наше Меню</h2>
+            
+            <!-- Фильтры категорий -->
+            <div class="filter-btns">
+                <button class="filter-btn active" data-category="all">Все</button>
+                <button class="filter-btn" data-category="coffee">Кофе</button>
+                <button class="filter-btn" data-category="tea">Чаи & Напитки</button>
+                <button class="filter-btn" data-category="desserts">Десерты</button>
+            </div>
+
+            <!-- Сетка товаров -->
+            <div class="menu-grid">
+                
+                <!-- Кофе -->
+                <div class="menu-card" data-category="coffee">
+                    <div class="card-badge">Хит</div>
+                    <div class="card-img-placeholder">☕</div>
+                    <h3>Эспрессо Тоник</h3>
+                    <p>Двойной эспрессо, тоник, сок лайма и лед.</p>
+                    <div class="card-footer">
+                        <span class="price">350 ₽</span>
+                        <button class="btn-add" data-id="1" data-name="Эспрессо Тоник" data-price="350">+</button>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="coffee">
+                    <div class="card-img-placeholder">🥤</div>
+                    <h3>Айс Капучино</h3>
+                    <p>Освежающий эспрессо со льдом и пышной пеной.</p>
+                    <div class="card-footer">
+                        <span class="price">320 ₽</span>
+                        <button class="btn-add" data-id="2" data-name="Айс Капучино" data-price="320">+</button>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="coffee">
+                    <div class="card-img-placeholder">☕</div>
+                    <h3>Раф Арахис-Карамель</h3>
+                    <p>Нежный кофейный напиток на сливках с арахисовой пастой.</p>
+                    <div class="card-footer">
+                        <span class="price">390 ₽</span>
+                        <button class="btn-add" data-id="3" data-name="Раф Арахис-Карамель" data-price="390">+</button>
+                    </div>
+                </div>
+
+                <!-- Чаи -->
+                <div class="menu-card" data-category="tea">
+                    <div class="card-badge">New</div>
+                    <div class="card-img-placeholder">🍵</div>
+                    <h3>Чай Облепиха-Имбирь</h3>
+                    <p>Согревающий согревающий чай со свежей облепихой.</p>
+                    <div class="card-footer">
+                        <span class="price">310 ₽</span>
+                        <button class="btn-add" data-id="4" data-name="Чай Облепиха-Имбирь" data-price="310">+</button>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="tea">
+                    <div class="card-img-placeholder">🍵</div>
+                    <h3>Матча Латте</h3>
+                    <p>Японский зеленый чай матча на кокосовом молоке.</p>
+                    <div class="card-footer">
+                        <span class="price">360 ₽</span>
+                        <button class="btn-add" data-id="5" data-name="Матча Латте" data-price="360">+</button>
+                    </div>
+                </div>
+
+                <!-- Десерты -->
+                <div class="menu-card" data-category="desserts">
+                    <div class="card-badge">Хит</div>
+                    <div class="card-img-placeholder">🍰</div>
+                    <h3>Фисташковый чизкейк</h3>
+                    <p>Нежная текстура с натуральной фисташковой пастой.</p>
+                    <div class="card-footer">
+                        <span class="price">380 ₽</span>
+                        <button class="btn-add" data-id="6" data-name="Фисташковый чизкейк" data-price="380">+</button>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="desserts">
+                    <div class="card-img-placeholder">🥐</div>
+                    <h3>Круассан с миндалем</h3>
+                    <p>Свежая выпечка с миндальным кремом и лепестками.</p>
+                    <div class="card-footer">
+                        <span class="price">250 ₽</span>
+                        <button class="btn-add" data-id="7" data-name="Круассан с миндалем" data-price="250">+</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Модальное окно Корзины -->
+    <div class="modal" id="cart-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Ваш Заказ</h3>
+                <button class="close-modal" id="close-modal">&times;</button>
+            </div>
+            <div class="cart-items" id="cart-items">
+                <p class="empty-msg">Корзина пока пуста</p>
+            </div>
+            <div class="modal-footer">
+                <div class="cart-total">Итого: <span id="cart-total-price">0</span> ₽</div>
+                <button class="btn btn-primary btn-checkout" id="checkout-btn">Оформить заказ</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
